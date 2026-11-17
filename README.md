@@ -9,6 +9,7 @@
   <a href="https://github.com/CristhianBravo865/liberte/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/CristhianBravo865/liberte/actions/workflows/tests.yml/badge.svg"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-19d3c5">
   <img alt="Ruta disponible: Spotify a YouTube Music" src="https://img.shields.io/badge/ruta-Spotify%20%E2%86%92%20YouTube%20Music-19d3c5">
+  <a href="LICENSE.md"><img alt="Licencia: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licencia-no%20comercial-19d3c5"></a>
   <img alt="Funciona en local" src="https://img.shields.io/badge/datos-solo%20en%20tu%20equipo-19d3c5">
 </p>
 
@@ -32,6 +33,7 @@ la grabación que supera todos los filtros. Lo que no es seguro te lo enseña pa
 - [Privacidad y seguridad](#privacidad-y-seguridad)
 - [Limitaciones conocidas](#limitaciones-conocidas)
 - [Documentación](#documentación)
+- [Licencia](#licencia)
 
 ## Características
 
@@ -175,3 +177,11 @@ Más detalle en [docs/arquitectura.md](docs/arquitectura.md#seguridad).
 | [docs/api.md](docs/api.md) | Referencia de la API local |
 | [docs/anadir-servicio.md](docs/anadir-servicio.md) | Guía para añadir un origen o un destino |
 | [CHANGELOG.md](CHANGELOG.md) | Historial de cambios |
+
+## Licencia
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md). Puedes usar, copiar, modificar y compartir
+Liberté con fines educativos, de estudio, de investigación o personales. **No se permite
+el uso comercial.** Al redistribuirlo, conserva el aviso de copyright y el texto de la licencia.
+
+Copyright © 2026 Cristhian Bravo.

@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## Sin publicar
+
+- Licencia PolyForm Noncommercial 1.0.0: uso educativo y personal, sin uso comercial.
+
 ## 0.2.0
 
 ### Añadido

@@ -3,6 +3,8 @@ name = "liberte"
 version = "0.2.0"
 description = "Transfiere tus playlists entre servicios eligiendo la grabación exacta."
 requires-python = ">=3.10"
+license = { file = "LICENSE.md" }
+authors = [{ name = "Cristhian Bravo" }]
 dependencies = ["fastapi", "uvicorn[standard]", "ytmusicapi", "requests"]
 
 [project.optional-dependencies]
