@@ -1,0 +1,38 @@
+# --- Credenciales y sesiones: nunca al repositorio ---
+.env
+.env.*
+.cache
+browser.json
+oauth.json
+data/
+
+# --- Datos personales de evaluación (tu playlist y sus resultados) ---
+eval/data/
+eval/*.sqlite*
+eval/run_*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# --- Python ---
+.venv/
+.venv-win/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# --- Salidas del prototipo y notas locales ---
+no_encontradas.txt
+prototype/match.log
+PROMPT_FABLE.md
+
+# --- Sistema y editores ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

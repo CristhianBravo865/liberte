@@ -1,0 +1,23 @@
+[project]
+name = "liberte"
+version = "0.2.0"
+description = "Transfiere tus playlists entre servicios eligiendo la grabación exacta."
+requires-python = ">=3.10"
+dependencies = ["fastapi", "uvicorn[standard]", "ytmusicapi", "requests"]
+
+[project.optional-dependencies]
+login = ["playwright"]
+dev = ["pytest", "httpx"]
+
+[project.scripts]
+liberte = "liberte.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["liberte*"]
+
+[tool.setuptools.package-data]
+liberte = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

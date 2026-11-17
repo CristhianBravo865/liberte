@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+ytmusicapi
+requests
+# Ventana de inicio de sesion guiado (despues: python -m playwright install chromium)
+playwright
+# Solo para desarrollo
+pytest
+httpx

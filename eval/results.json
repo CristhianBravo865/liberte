@@ -1,0 +1,40 @@
+{
+ "Liberté": {
+  "algoritmo": "Liberté",
+  "canciones": 813,
+  "con_eleccion": 806,
+  "ref_mismo_video": 694,
+  "ref_equivalente": 73,
+  "ref_distinto": 41,
+  "ref_sin_eleccion": 5,
+  "obj_duracion_fuera_5s": 17,
+  "obj_artista_distinto": 0,
+  "obj_titulo_distinto": 0,
+  "obj_version_distinta": 1,
+  "obj_no_audio_album": 5,
+  "obj_elecciones_limpias": 786,
+  "confianza_high": 768,
+  "confianza_high_limpias": 768,
+  "confianza_medium": 22,
+  "confianza_medium_limpias": 18,
+  "confianza_low": 16,
+  "confianza_low_limpias": 0,
+  "confianza_none": 7,
+  "confianza_none_limpias": 0
+ },
+ "Prototipo s2y.py": {
+  "algoritmo": "Prototipo s2y.py",
+  "canciones": 813,
+  "con_eleccion": 811,
+  "ref_mismo_video": 781,
+  "ref_equivalente": 18,
+  "ref_distinto": 14,
+  "ref_sin_eleccion": 0,
+  "obj_duracion_fuera_5s": 27,
+  "obj_artista_distinto": 24,
+  "obj_titulo_distinto": 1,
+  "obj_version_distinta": 16,
+  "obj_no_audio_album": 4,
+  "obj_elecciones_limpias": 762
+ }
+}
